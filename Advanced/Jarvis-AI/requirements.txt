@@ -1,0 +1,5 @@
+groq
+SpeechRecognition
+PyAudio
+pyttsx3
+pywin32

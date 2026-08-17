@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JARVIS AI — Project Guide</title>
+<style>
+body{font-family:Arial,sans-serif;max-width:900px;margin:auto;padding:32px;line-height:1.6;background:#0f1115;color:#e8e8e8}
+h1,h2{color:#8be9fd} code,pre{background:#191c24;padding:4px 7px;border-radius:6px}
+pre{padding:16px;overflow:auto} .card{background:#171a21;padding:20px;border-radius:12px;margin:18px 0}
+.warning{border-left:4px solid #ffb86c;padding-left:16px}
+</style>
+</head>
+<body>
+<h1>JARVIS AI</h1>
+<p>A Python voice assistant project using Groq for AI responses, Google Speech Recognition for speech input, Windows SAPI/pyttsx3 for speech output, and Pollinations AI for image generation.</p>
+
+<div class="card">
+<h2>1. Install Python packages</h2>
+<pre>pip install -r requirements.txt</pre>
+</div>
+
+<div class="card">
+<h2>2. Add your API key safely</h2>
+<p>The GitHub version contains no real API key. Set your own Groq key as an environment variable.</p>
+<pre>setx GROQ_API_KEY "your_groq_api_key_here"</pre>
+<p>Restart the terminal after running the command.</p>
+</div>
+
+<div class="card">
+<h2>3. Run</h2>
+<pre>python jarvis.py</pre>
+</div>
+
+<div class="card">
+<h2>4. Example commands</h2>
+<ul>
+<li>Say <b>Jarvis</b> to activate.</li>
+<li>Ask for the time or date.</li>
+<li>Ask it to search the web.</li>
+<li>Ask it to open a website.</li>
+<li>Ask it to play/search for a song on YouTube.</li>
+<li>Ask it to generate an image.</li>
+<li>Say <b>Jarvis sleep</b> to pause the assistant.</li>
+<li>Say <b>stop</b> while narration is running to interrupt it.</li>
+</ul>
+</div>
+
+<div class="card warning">
+<h2>GitHub safety</h2>
+<p>Never upload your real API key, <code>.env</code> files, personal Windows paths, or other machine-specific configuration.</p>
+</div>
+</body>
+</html>
